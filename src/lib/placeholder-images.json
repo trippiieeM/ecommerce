@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "ergonomic-chair",
+      "description": "An ergonomic office chair",
+      "imageUrl": "https://images.unsplash.com/photo-1688578735427-994ecdea3ea4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxvZmZpY2UlMjBjaGFpcnxlbnwwfHx8fDE3NjMyMDcxMDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "office chair"
+    },
+    {
+      "id": "wireless-headphones",
+      "description": "Noise-cancelling wireless headphones",
+      "imageUrl": "https://images.unsplash.com/photo-1585298723682-7115561c51b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoZWFkcGhvbmVzfGVufDB8fHx8MTc2MzIyNzU0NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "headphones"
+    },
+    {
+      "id": "smart-watch",
+      "description": "A modern smart watch with fitness tracking",
+      "imageUrl": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MzIzNjQxNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "minimalist-desk",
+      "description": "A minimalist wooden desk",
+      "imageUrl": "https://images.unsplash.com/photo-1595351475754-8a520e0bc3a3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d29vZCUyMGRlc2t8ZW58MHx8fHwxNzYzMjcxOTA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wood desk"
+    },
+    {
+      "id": "ceramic-vase-set",
+      "description": "A set of three ceramic vases",
+      "imageUrl": "https://images.unsplash.com/photo-1704481235083-b70ae2ffee2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjZXJhbWljJTIwdmFzZXN8ZW58MHx8fHwxNzYzMjE0NjcyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic vases"
+    },
+    {
+      "id": "portable-speaker",
+      "description": "A portable bluetooth speaker",
+      "imageUrl": "https://images.unsplash.com/photo-1598034989845-48532781987e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Ymx1ZXRvb3RoJTIwc3BlYWtlcnxlbnwwfHx8fDE3NjMxODA1NzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bluetooth speaker"
+    },
+    {
+      "id": "led-desk-lamp",
+      "description": "A sleek LED desk lamp",
+      "imageUrl": "https://images.unsplash.com/photo-1601642964568-1917224f4e4d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3NjMyMTgyNTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "cotton-throw-blanket",
+      "description": "A soft cotton throw blanket",
+      "imageUrl": "https://images.unsplash.com/photo-1674475761156-9c6c149b4d02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0aHJvdyUyMGJsYW5rZXR8ZW58MHx8fHwxNzYzMTU1ODQ2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "throw blanket"
+    },
+    {
+      "id": "vr-headset",
+      "description": "An immersive virtual reality headset",
+      "imageUrl": "https://images.unsplash.com/photo-1702471897393-47ec1ba1192b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx2ciUyMGhlYWRzZXR8ZW58MHx8fHwxNzYzMTU5MTM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vr headset"
+    },
+    {
+      "id": "modern-sofa",
+      "description": "A comfortable modern sofa",
+      "imageUrl": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2Rlcm4lMjBzb2ZhfGVufDB8fHx8MTc2MzIwNTI5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern sofa"
+    },
+    {
+      "id": "coffee-maker",
+      "description": "A drip coffee maker",
+      "imageUrl": "https://images.unsplash.com/photo-1593369196682-6d8ec9ff3ae0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBtYWtlcnxlbnwwfHx8fDE3NjMxOTkxOTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee maker"
+    },
+    {
+      "id": "yoga-mat",
+      "description": "An eco-friendly yoga mat",
+      "imageUrl": "https://images.unsplash.com/photo-1624651208388-f8726eace8f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8eW9nYSUyMG1hdHxlbnwwfHx8fDE3NjMxNzUzOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga mat"
+    }
+  ]
 }
